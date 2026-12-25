@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "reorder-planner"
+version = "0.1.0"
+description = "Per-product demand forecasts and reorder quantities for a distributor, chosen by backtest and checked by simulating the weeks that follow."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "piterramon33" }]
+requires-python = ">=3.11"
+keywords = ["forecasting", "inventory", "supply-chain", "holt-winters", "croston"]
+dependencies = ["numpy>=1.26"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+reorder = "reorder.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/reorder"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
