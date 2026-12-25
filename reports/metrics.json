@@ -1,0 +1,136 @@
+{
+  "catalogue_1": {
+    "products": 40,
+    "wape": {
+      "seasonal_naive": 0.6445,
+      "moving_average": 0.5004,
+      "holt_winters": 0.5487,
+      "croston": 0.4981,
+      "chosen per product": 0.5086
+    },
+    "wape_by_shape": {
+      "erratic": {
+        "seasonal_naive": 0.65,
+        "moving_average": 0.545,
+        "holt_winters": 0.606,
+        "croston": 0.553,
+        "chosen per product": 0.558
+      },
+      "seasonal": {
+        "seasonal_naive": 0.614,
+        "moving_average": 0.496,
+        "holt_winters": 0.538,
+        "croston": 0.495,
+        "chosen per product": 0.501
+      },
+      "slow": {
+        "seasonal_naive": 1.294,
+        "moving_average": 1.426,
+        "holt_winters": 1.305,
+        "croston": 1.35,
+        "chosen per product": 1.408
+      },
+      "steady": {
+        "seasonal_naive": 0.563,
+        "moving_average": 0.445,
+        "holt_winters": 0.477,
+        "croston": 0.441,
+        "chosen per product": 0.457
+      },
+      "trend": {
+        "seasonal_naive": 0.572,
+        "moving_average": 0.472,
+        "holt_winters": 0.469,
+        "croston": 0.456,
+        "chosen per product": 0.492
+      }
+    },
+    "methods_chosen": {
+      "holt_winters": 12,
+      "croston": 14,
+      "moving_average": 11,
+      "seasonal_naive": 3
+    },
+    "simulation": {
+      "planner": {
+        "fill_rate": 0.962,
+        "stockout_days_share": 0.0317,
+        "average_stock_value": 77637.0,
+        "products_below_95pct": 14
+      },
+      "rule_of_thumb": {
+        "fill_rate": 0.9834,
+        "stockout_days_share": 0.0187,
+        "average_stock_value": 107872.0,
+        "products_below_95pct": 8
+      }
+    }
+  },
+  "catalogue_2_fresh": {
+    "products": 40,
+    "wape": {
+      "seasonal_naive": 0.6805,
+      "moving_average": 0.5464,
+      "holt_winters": 0.5745,
+      "croston": 0.5323,
+      "chosen per product": 0.5656
+    },
+    "wape_by_shape": {
+      "erratic": {
+        "seasonal_naive": 0.735,
+        "moving_average": 0.554,
+        "holt_winters": 0.588,
+        "croston": 0.527,
+        "chosen per product": 0.58
+      },
+      "seasonal": {
+        "seasonal_naive": 0.6,
+        "moving_average": 0.538,
+        "holt_winters": 0.539,
+        "croston": 0.495,
+        "chosen per product": 0.539
+      },
+      "slow": {
+        "seasonal_naive": 1.411,
+        "moving_average": 1.404,
+        "holt_winters": 1.364,
+        "croston": 1.404,
+        "chosen per product": 1.581
+      },
+      "steady": {
+        "seasonal_naive": 0.632,
+        "moving_average": 0.495,
+        "holt_winters": 0.504,
+        "croston": 0.488,
+        "chosen per product": 0.505
+      },
+      "trend": {
+        "seasonal_naive": 0.607,
+        "moving_average": 0.475,
+        "holt_winters": 0.493,
+        "croston": 0.487,
+        "chosen per product": 0.49
+      }
+    },
+    "methods_chosen": {
+      "holt_winters": 19,
+      "moving_average": 6,
+      "croston": 14,
+      "seasonal_naive": 1
+    },
+    "simulation": {
+      "planner": {
+        "fill_rate": 0.9524,
+        "stockout_days_share": 0.0384,
+        "average_stock_value": 78450.0,
+        "products_below_95pct": 9
+      },
+      "rule_of_thumb": {
+        "fill_rate": 0.9879,
+        "stockout_days_share": 0.0187,
+        "average_stock_value": 104330.0,
+        "products_below_95pct": 7
+      }
+    }
+  }
+}

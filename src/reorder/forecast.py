@@ -47,7 +47,9 @@ def croston(history: np.ndarray, horizon: int, alpha: float = 0.1) -> np.ndarray
     sales = np.flatnonzero(history > 0)
     if len(sales) < 2:
         return np.full(horizon, history.mean())
-    size, gap, last = history[sales[0]], max(float(sales[0] + 1), 1.0), sales[0]
+    # Start from the first observed gaps between sales, not from the first sale's
+    # position: a sale on day one would otherwise start the gap at 1 and inflate demand.
+    size, gap, last = history[sales[0]], float(np.diff(sales[:4]).mean()), sales[0]
     for index in sales[1:]:
         size = alpha * history[index] + (1 - alpha) * size
         gap = alpha * (index - last) + (1 - alpha) * gap
